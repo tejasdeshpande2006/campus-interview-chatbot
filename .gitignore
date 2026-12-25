@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+/history.json
+/interview_history.db
+/*.sqlite
+/*.sqlite3

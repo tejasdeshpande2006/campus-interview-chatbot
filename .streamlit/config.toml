@@ -1,0 +1,46 @@
+[theme]
+base = "light"
+primaryColor = "#1E5A7A"
+backgroundColor = "#F4F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1D2935"
+borderColor = "#D7E0E8"
+font = "sans-serif"
+headingFont = "sans-serif"
+codeFont = "monospace"
+baseRadius = "medium"
+buttonRadius = "medium"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+headingFontSizes = ["2.4rem", "1.8rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#EDF2F6"
+secondaryBackgroundColor = "#E3EBF1"
+textColor = "#1D2935"
+borderColor = "#D1DCE5"
+primaryColor = "#1E5A7A"
+linkColor = "#1E5A7A"
+codeBackgroundColor = "#E1E9EF"
+codeTextColor = "#1D2935"
+
+[theme.dark]
+primaryColor = "#78B8D7"
+backgroundColor = "#0E1720"
+secondaryBackgroundColor = "#162330"
+textColor = "#E6EDF3"
+borderColor = "#2D3C49"
+codeBackgroundColor = "#1C2A37"
+codeTextColor = "#E6EDF3"
+
+[theme.dark.sidebar]
+backgroundColor = "#121E29"
+secondaryBackgroundColor = "#1A2936"
+textColor = "#E6EDF3"
+borderColor = "#2D3C49"
+primaryColor = "#78B8D7"
+linkColor = "#9CCDE3"
+codeBackgroundColor = "#20313F"
+codeTextColor = "#E6EDF3"
